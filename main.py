@@ -8,12 +8,10 @@ detector = HandDetector()
 game = SnakeGame()
 
 running = True
-
 while running:
     success, img = cap.read()
     if not success:
         break
-
     img = cv2.flip(img, 1)
     img = detector.find_hand(img)
 
